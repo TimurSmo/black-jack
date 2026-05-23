@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blackjack</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="felt-texture"></div>
+  <div class="table-arc"></div>
+
+  <main class="game-wrap">
+
+    <header class="game-header">
+      <div class="logo-lock">
+        <span class="logo-suit">♦</span>
+        <h1 class="logo-text">BLACKJACK</h1>
+        <span class="logo-suit">♦</span>
+      </div>
+    </header>
+
+    <section class="zone dealer-zone">
+      <div class="zone-label">
+        <span>DEALER</span>
+        <span class="score-badge" id="dealer-score">—</span>
+      </div>
+      <div class="hand" id="dealer-hand"></div>
+    </section>
+
+    <div class="status-banner" id="status-banner">
+      <span id="status-text">Choose your chips and press DEAL</span>
+    </div>
+
+    <section class="zone player-zone">
+      <div class="zone-label">
+        <span>YOU</span>
+        <span class="score-badge player-badge" id="player-score">—</span>
+      </div>
+      <div class="hand" id="player-hand"></div>
+    </section>
+
+    <div class="bank-row">
+      <div class="bank-block">
+        <span class="bank-label">BALANCE</span>
+        <span class="bank-value" id="balance">1000</span>
+      </div>
+      <div class="bank-block center">
+        <span class="bank-label">BET</span>
+        <span class="bank-value accent" id="current-bet">0</span>
+      </div>
+      <div class="bank-block right">
+        <span class="bank-label">LAST WIN</span>
+        <span class="bank-value" id="last-win">—</span>
+      </div>
+    </div>
+
+    <div class="chip-row" id="chip-row">
+      <button class="chip chip-5"   data-value="5">$5</button>
+      <button class="chip chip-25"  data-value="25">$25</button>
+      <button class="chip chip-50"  data-value="50">$50</button>
+      <button class="chip chip-100" data-value="100">$100</button>
+      <button class="chip chip-clr" id="clear-bet">CLR</button>
+    </div>
+
+    <div class="action-row">
+      <button class="btn btn-deal"   id="btn-deal">DEAL</button>
+      <button class="btn btn-hit"    id="btn-hit"    disabled>HIT</button>
+      <button class="btn btn-stand"  id="btn-stand"  disabled>STAND</button>
+      <button class="btn btn-double" id="btn-double" disabled>DOUBLE</button>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
